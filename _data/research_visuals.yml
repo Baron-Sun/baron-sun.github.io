@@ -24,7 +24,7 @@ phenomena:
     description: Interactive AI systems + behavioral experiments → privacy comprehension and human agency → Empowering Users in Digital Privacy Management through Interactive LLM-Based Agents (ICLR 2025).
   - id: q-sufficiency
     label: Information sufficiency
-    description: LLM and NLP evaluation → information sufficiency and adaptive stopping → Language Models (Mostly) Know When to Stop Reading (NeurIPS 2025).
+    description: "LLM and NLP evaluation → information sufficiency and adaptive stopping → Knowing When to Stop: Efficient Context Processing via Latent Sufficiency Signals (NeurIPS 2025)."
   - id: q-policy
     label: Adaptive policy communication
     description: LLM/NLP + computational social science + corpus annotation → adaptive policy communication → CAPC-CG (ACL 2026 Main, Oral).
@@ -48,12 +48,12 @@ papers:
     description: Interactive AI systems + behavioral experiments → privacy comprehension and human agency → Empowering Users in Digital Privacy Management through Interactive LLM-Based Agents (ICLR 2025).
   - id: p-stop
     key: stop
-    short: When Language Models Stop Reading
-    title: Language Models (Mostly) Know When to Stop Reading
+    short: Knowing When to Stop
+    title: "Knowing When to Stop: Efficient Context Processing via Latent Sufficiency Signals"
     venue: NeurIPS 2025
-    authors: Ruixi Xie · Jiacheng Wang · Petru Rosu · Chunyang Deng · Bolun Sun · Zining Lin · Bhuwan Dhingra
-    url: https://openreview.net/pdf?id=naAUSeyoZ7
-    description: LLM and NLP evaluation → information sufficiency and adaptive stopping → Language Models (Mostly) Know When to Stop Reading (NeurIPS 2025).
+    authors: Roy Xie · Junlin Wang · Paul Rosu · Chunyuan Deng · Bolun Sun · Zihao Lin · Bhuwan Dhingra
+    url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/3afa7f9b7ac8da474b3d915570d58291-Abstract-Conference.html
+    description: "LLM and NLP evaluation → information sufficiency and adaptive stopping → Knowing When to Stop: Efficient Context Processing via Latent Sufficiency Signals (NeurIPS 2025)."
   - id: p-capc
     key: capc
     short: CAPC-CG Policy Communication Corpus
