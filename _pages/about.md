@@ -18,6 +18,7 @@ redirect_from:
     <p class="profile-lede">I study human-centered AI and human–AI decision-making, focusing on how AI shapes the information people encounter, the judgments they form, and the decisions they make.</p>
     <nav class="profile-links" aria-label="Contact and academic profiles">
       <a href="#contact"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i><span>Email</span></a>
+      <a href="/files/Bolun_Sun_CV.pdf" target="_blank" rel="noopener noreferrer"><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i><span>CV</span></a>
       <a href="https://scholar.google.com/citations?user=0y7-RYQAAAAJ&amp;hl" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar" aria-hidden="true"></i><span>Google Scholar</span></a>
       <a href="https://github.com/Baron-Sun" target="_blank" rel="noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span>GitHub</span></a>
       <a href="https://www.instagram.com/baron.sun_/" target="_blank" rel="noopener noreferrer"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i><span>Instagram</span></a>
@@ -41,7 +42,7 @@ redirect_from:
   <div class="home-section__body">
     <p>I am a Ph.D. student at the <a href="https://www.kellogg.northwestern.edu/">Kellogg School of Management</a>, <a href="https://www.northwestern.edu/">Northwestern University</a>, working with Professor <a href="https://williamjbrady.com/">William J. Brady</a>.</p>
     <p>Before joining Northwestern, I was a Research Engineer at the <a href="https://snfagora.jhu.edu/">SNF Agora Institute at Johns Hopkins University</a>, working with Professor <a href="https://politicalscience.jhu.edu/directory/yuen-yuen-ang/">Yuen Yuen Ang</a> and <a href="https://charleschang.me/">Charles Chang</a>. I hold dual master’s degrees in Information Systems and Computer Science from Johns Hopkins, with a concentration in Human Language Technology.</p>
-    <p>I earned my bachelor’s degree in Informatics from the <a href="https://ics.uci.edu/">Donald Bren School of Information and Computer Sciences at UC Irvine</a>, specializing in Human-Computer Interaction and Health Informatics, and worked with Professor <a href="https://markwarschauer.com/">Mark Warschauer</a> and Dr. Dandan Yang on educational technology. My research is computational and interdisciplinary, combining AI and NLP methods with perspectives from computational social science, HCI, and behavioral science. I am also increasingly incorporating behavioral experiments from the social sciences to study how people interact with and make decisions alongside AI. I have published multiple papers in top-tier conferences, including ICLR, NeurIPS, and ACL, where I also serve as a reviewer.</p>
+    <p>I earned my bachelor’s degree in Informatics from the <a href="https://ics.uci.edu/">Donald Bren School of Information and Computer Sciences at UC Irvine</a>, specializing in Human-Computer Interaction and Health Informatics, and worked with Professor <a href="https://markwarschauer.com/">Mark Warschauer</a> and Dr. Dandan Yang on educational technology. My research is computational and interdisciplinary, combining AI and NLP methods with perspectives from computational social science, HCI, and behavioral science. I am also increasingly incorporating behavioral experiments from the social sciences to study how people interact with and make decisions alongside AI. I have published papers at top-tier venues including ICLR, NeurIPS, ACL, and EMNLP, and I serve as a reviewer for NeurIPS, ICLR, and AAAI.</p>
     <p class="contact-note" id="contact">
       <span><i class="fas fa-fw fa-envelope" aria-hidden="true"></i>Email: bolun.sun AT kellogg.northwestern.edu</span>
       <span class="contact-note__divider" aria-hidden="true">·</span>
@@ -94,7 +95,7 @@ redirect_from:
     </li>
     <li class="news-item">
       <time datetime="2025-09">2025.09</time>
-      <p>🎉 Paper accepted to <strong>NeurIPS 2025</strong>: <a href="https://openreview.net/forum?id=naAUSeyoZ7" target="_blank" rel="noopener noreferrer">Language Models (Mostly) Know When to Stop Reading</a>.</p>
+      <p>🎉 Paper accepted to <strong>NeurIPS 2025</strong>: <a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/3afa7f9b7ac8da474b3d915570d58291-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">Knowing When to Stop: Efficient Context Processing via Latent Sufficiency Signals</a>.</p>
     </li>
     <li class="news-item">
       <time datetime="2025-07">2025.07</time>
