@@ -1,0 +1,30 @@
+---
+layout: default
+title: "Blog"
+permalink: /blog/
+description: "Essays by Bolun Sun on how people use AI, form judgments, and make decisions. Read in English or Chinese."
+header:
+  image: ai-and-investing/markets.jpg
+---
+<main id="main" class="blog-shell blog-index">
+  <h1>Blog</h1>
+  {% for post in site.posts %}
+  <article class="blog-entry">
+    {% if post.header.image %}
+    <a class="blog-art" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
+      <img src="{{ post.header.image | prepend: '/images/' | relative_url }}" width="1600" height="800" alt="">
+    </a>
+    {% endif %}
+    <div>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+      {% if post.chinese_title %}<a class="blog-zh-title" lang="zh-Hans" hreflang="zh-Hans" href="{{ post.chinese_url | relative_url }}">{{ post.chinese_title }}</a>{% endif %}
+      <p>{{ post.description | escape }}</p>
+      <nav aria-label="Read this article">
+        <a href="{{ post.url | relative_url }}" hreflang="en">Read in English <span aria-hidden="true">→</span></a>
+        {% if post.chinese_url %}<a href="{{ post.chinese_url | relative_url }}" hreflang="zh-Hans" lang="zh-Hans">阅读中文 <span aria-hidden="true">→</span></a>{% endif %}
+      </nav>
+    </div>
+  </article>
+  {% endfor %}
+</main>
