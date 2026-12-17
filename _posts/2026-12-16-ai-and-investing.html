@@ -1,0 +1,105 @@
+---
+layout: blog-post
+title: "Why I Think General-Purpose AI Will Never Replace Human Judgment in Investing"
+chinese_title: "为什么我认为，通用 AI 永远无法替代人类炒股？"
+lang: en
+og_locale: en_US
+date: 2026-12-16 12:00:00 -0600
+permalink: /blog/ai-and-investing/
+english_url: /blog/ai-and-investing/
+chinese_url: /blog/ai-and-investing/zh/
+description: "A hundred million people can ask AI about the weather without changing it. What happens when they ask which stock to buy?"
+excerpt: "A hundred million people can ask AI about the weather without changing it. What happens when they ask which stock to buy?"
+header:
+  image: ai-and-investing/markets.jpg
+cover_alt: "An amphitheater of investors watches a single AI model and a rising market line."
+---
+
+<p>Lately I’ve seen people ask ChatGPT, Claude, and Gemini to analyze stocks, pick investments, and rebalance their portfolios. Some even connect a model to a brokerage account and let it trade.</p>
+<p>I work on AI and quantitative research, and I’m excited about what AI can do in finance. Still, even if general-purpose AI eventually reasons far better than any of us, I doubt that ordinary investors will be able to rely on it to consistently beat the market.</p>
+<p>To explain why, let me start with the weather in Chicago.</p>
+
+<h2 id="reflexivity">1. Markets can react to their own forecasts</h2>
+<p>Suppose you ask AI whether it will rain in Chicago tomorrow.</p>
+<p>A hundred million people could get the same answer. It would make no difference to tomorrow’s weather.</p>
+<p>Now ask AI which stock will go up tomorrow.</p>
+<p>If a hundred million people get the same answer and act on it, they may already have changed the outcome.</p>
+<p>Imagine a stock trading at $100. After studying the company, the model estimates its fair value at $120. Buy at $100 and you have 20% upside if the price reaches that estimate. But if several million people read the same analysis and start buying, you might pay $125 by the time your order goes through.</p>
+<p class="takeaway"><strong>The model could get the valuation exactly right and you could still lose money.</strong></p>
+<p>There’s an even more interesting possibility. A higher share price can make it cheaper for the company to raise capital, expand production, or acquire a competitor. That could change the very fundamentals the model used to value the stock.</p>
+<p>George Soros calls this <a href="https://www.georgesoros.com/2008/11/06/the_crisis_what_to_do_about_it/">reflexivity</a>. What investors believe can move prices. Prices, in turn, can change the underlying business and give investors a reason to revise their beliefs.</p>
+<p>This reminds me of a challenge I often run into when studying human behavior. People can change what they do when they realize someone is observing them or when they figure out what an experiment is testing. I think about that a lot in markets. Once a forecast becomes public, people respond to it. Their responses become part of the outcome we were trying to predict.</p>
+
+<h2 id="capacity">2. Why keep a winning strategy private?</h2>
+<p>One investor I’ve long admired is Jim Simons, the founder of Renaissance Technologies. Consider the firm’s flagship Medallion Fund.</p>
+<p>In 1993, Medallion stopped accepting new outside money. By 2005, the firm had largely finished returning capital to outside investors. In his <a href="https://www.govinfo.gov/content/pkg/CHRG-110hhrg56582/pdf/CHRG-110hhrg56582.pdf#page=135">testimony before Congress</a>, Simons gave a remarkably simple explanation. The fund had grown too large.</p>
+<p>Between 1988 and 2018, Medallion’s annual returns averaged 66.07% before fees. Even after substantial management and performance fees, the average was 39.20%.</p>
+<figure>
+  <a href="/images/ai-and-investing/medallion.webp"><img src="/images/ai-and-investing/medallion.webp" width="1600" height="836" alt="Medallion’s annual returns from 1988 through 2018 averaged 66.07% before fees and 39.20% after fees." loading="lazy"></a>
+  <figcaption>Arithmetic means of 31 annual returns. Data from <a href="https://www.cornell-capital.com/uploads/papers/medallion-fund.pdf#page=4">Bradford Cornell, Table 1</a>.</figcaption>
+</figure>
+<p>Why would a fund making that much money want less of it to manage?</p>
+<p>Every trading strategy has a limit to how much capital it can put to work effectively. Investors call this <strong>strategy capacity</strong>. Imagine you’ve found a short-term trade that works well.</p>
+<ul>
+  <li>With $100,000, you can get in and out easily.</li>
+  <li>With $10 million, the price you actually get might differ considerably from the price you expected.</li>
+  <li>With $1 billion, your own orders may move the market.</li>
+</ul>
+<p>Beyond a certain size, transaction costs and the impact of your orders on prices can eat away at the returns that attracted you in the first place.</p>
+<p>Holding a broad index lets us participate in the growth of businesses across the economy. Beta measures how sensitive an investment is to market movements. The extra return we hope to earn after accounting for the risks we take is what we’re looking for when we talk about seeking alpha.</p>
+<p>There’s a simple bit of <a href="https://web.stanford.edu/~wfsharpe/art/active/active.htm">arithmetic</a> here. If the benchmark is the entire market, the average dollar invested actively earns the market return before costs. For every dollar of outperformance, someone else has a dollar of underperformance. Trading and management costs put active investors as a group behind.</p>
+<p>A fund managing too much money and millions of people independently copying one public strategy might look very different. When they all place the same orders at the same time, the market faces much the same problem.</p>
+
+<h2 id="crowding">3. Why popular stock-picking services make me cautious</h2>
+<p>Take Seeking Alpha’s <a href="https://help.seekingalpha.com/what-criteria-does-alpha-picks-use-to-select-its-top-performers">Alpha Picks</a>. The service selects two stocks a month using a quantitative model that considers valuation, growth, profitability, earnings revisions, and momentum.</p>
+<figure>
+  <a href="/images/ai-and-investing/alpha-picks.webp"><img src="/images/ai-and-investing/alpha-picks.webp" width="1600" height="744" loading="lazy" alt="In the six months shown, Alpha Picks returned −34.10% and the S&amp;P 500 returned −8.78%."></a>
+  <figcaption>Adapted from my Seeking Alpha screenshot. A single six-month window tells us little about long-term performance or what caused the shortfall.</figcaption>
+</figure>
+<p>I can see the value of a model like this. But suppose the service starts with 1,000 subscribers, then grows to 100,000, and eventually reaches a million.</p>
+<p>If a wave of buy orders hits the same stock as soon as a pick comes out, who still gets the original price? The question matters especially when relatively few shares are available to trade.</p>
+<p>In a <a href="https://seekingalpha.com/article/4829591-finding-opportunity-in-uncertain-markets-with-alpha-picks">webinar</a>, the Alpha Picks team noted that announcements can cause brief price spikes in some smaller, low-float stocks. They also said those jumps often fade by the end of the day.</p>
+<p>As more money follows the same recommendations, I worry about three things.</p>
+<ul>
+  <li>On the way in, other buyers bid up the price I pay.</li>
+  <li>While I hold the stock, more money becomes concentrated in the same positions.</li>
+  <li>On the way out, everyone competes for the same limited pool of buyers.</li>
+</ul>
+<p>The model may still be excellent at picking stocks. Investors who arrive later may nevertheless struggle to reproduce its track record. That’s the problem with a <strong>crowded trade</strong>.</p>
+
+<h2 id="publication">4. What survives when a strategy goes public?</h2>
+<p>One paper I read closely in class was published in <em>The Journal of Finance</em> in 2016. McLean and Pontiff asked a wonderful question. Could publishing research on stock returns make those returns harder to predict?</p>
+<figure class="paper">
+  <a href="/images/ai-and-investing/mclean-pontiff.webp"><img src="/images/ai-and-investing/mclean-pontiff.webp" width="1650" height="1255" alt="Title and abstract of McLean and Pontiff’s 2016 Journal of Finance paper." loading="lazy"></a>
+  <figcaption>R. David McLean and Jeffrey Pontiff (2016), <a href="https://doi.org/10.1111/jofi.12365">Does Academic Research Destroy Stock Return Predictability?</a></figcaption>
+</figure>
+<p>The authors studied 97 variables that previous research had found useful for predicting differences in stock returns. Compared with returns in the original study periods, average portfolio returns were 26% lower after the sample ended but before publication, and 58% lower after publication.</p>
+<p>The gap was 32 percentage points. The authors used it to estimate how much of the decline could be attributed to investors trading on what they learned from published research.</p>
+<p>In other words, the more people learn about a pattern and try to profit from it, the weaker it can become.</p>
+<p class="takeaway"><strong>A successful strategy attracts capital. That capital can undermine the very success that drew it in.</strong></p>
+
+<h2 id="ai">5. What if AI is too good at its job?</h2>
+<p>One of the questions I study is whether AI makes people’s judgments more alike. Researchers call this homogenization. It’s also what draws me to the question of how AI will change trading.</p>
+<p>When we use similar language models to read the same earnings reports, news, and economic data, how often will we end up making the same investment decisions?</p>
+<p>In a 2026 <a href="https://www.aof.org.hk/docs/default-source/default-document-library/non-technical-summary-wp-no-12-2026.pdf">working paper</a>, Jiawei Wang analyzed trading in about 3,900 U.S. stocks. After ChatGPT launched, trading became more one-sided in stocks of companies whose filings were particularly hard to read. Earnings news also made its way into prices faster.</p>
+<figure class="paper">
+  <a href="/images/ai-and-investing/wang.webp"><img src="/images/ai-and-investing/wang.webp" width="1660" height="1676" alt="Title and abstract of Jiawei Wang’s working paper on language models, price discovery, and synchronized trading." loading="lazy"></a>
+  <figcaption>Jiawei Wang (2026), <a href="https://www.aof.org.hk/docs/default-source/default-document-library/full-text-wp-no-12-2026.pdf#page=3">Large Language Models, Price Discovery, and Synchronized Trading</a>. Hong Kong Institute for Monetary and Financial Research, Working Paper No. 12/2026.</figcaption>
+</figure>
+<p>What strikes me is how well those findings fit together. The faster AI helps people understand public information, the faster the market may absorb it.</p>
+<p>You might once have spent three hours reading a filing to find a detail the market had overlooked. Today AI might find it for you in ten seconds.</p>
+<p>It can also find that same detail for a few million other people in those ten seconds.</p>
+<p><strong>When everyone has the same informational advantage, who still has an edge?</strong></p>
+
+<h2 id="practice">6. How I use AI</h2>
+<p>I use AI almost every day. I ask it to organize earnings reports, analyze macroeconomic data, investigate unusual options activity, write backtesting code, and find holes in my reasoning.</p>
+<p>These are the questions I like to ask.</p>
+<ul>
+  <li>Where could my reasoning about this trade be wrong?</li>
+  <li>What expectations has the market already priced in?</li>
+  <li>How should I read this earnings report? Which risks are easy to miss?</li>
+</ul>
+<p>I expect more specialized AI trading systems to outperform human traders at particular tasks. A firm can give its systems proprietary data, execute trades on better terms, and limit how much capital follows a strategy. A general-purpose AI subscription available to anyone for $20 a month can do little on its own to give me those advantages.</p>
+<p><strong>AI can make everyone a better analyst. It can’t guarantee that everyone will beat the market.</strong></p>
+<p>However capable these models become, I suspect the ability to think independently and develop a view of your own will remain rare. In an age when we can ask AI almost anything, there’s something deeply human, even a little romantic, about making up our own minds.</p>
+<p>Thanks for reading. I hope you enjoyed it.</p>
