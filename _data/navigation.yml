@@ -23,8 +23,8 @@ main:
   #- title: "Talks"
     #url: /talks/
 
-  #- title: "Blog Posts"
-    #url: /year-archive/
+  - title: "Blog"
+    url: /blog/
 
   #- title: "Guide"
     #url: /markdown/
