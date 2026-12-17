@@ -1,0 +1,43 @@
+---
+layout: default
+---
+{% assign chinese = false %}
+{% if page.lang == 'zh-Hans' %}{% assign chinese = true %}{% endif %}
+{% assign link = page.url | absolute_url | url_encode %}
+{% assign name = page.title | url_encode %}
+<main id="main" class="blog-shell blog-post" lang="{{ page.lang }}">
+  <article>
+    <header>
+      <div class="blog-tools">
+        <a class="blog-back" href="{{ '/blog/' | relative_url }}"><span aria-hidden="true">←</span> Blog</a>
+        <nav aria-label="{% if chinese %}选择语言{% else %}Language{% endif %}">
+          <a lang="en" hreflang="en" href="{{ page.english_url | relative_url }}"{% unless chinese %} aria-current="page"{% endunless %}>English</a>
+          <a lang="zh-Hans" hreflang="zh-Hans" href="{{ page.chinese_url | relative_url }}"{% if chinese %} aria-current="page"{% endif %}>中文</a>
+        </nav>
+      </div>
+      <h1>{{ page.title | escape }}</h1>
+      <div class="blog-meta">
+        <span>Bolun Sun</span>
+        <time datetime="{{ page.date | date_to_xmlschema }}">{% if chinese %}{{ page.date | date: "%Y年%-m月%-d日" }}{% else %}{{ page.date | date: "%B %-d, %Y" }}{% endif %}</time>
+        <details class="blog-share">
+          <summary><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 15V2m-5 5 5-5 5 5M5 10H3v11h18V10h-2"/></svg>{% if chinese %}分享{% else %}Share{% endif %}</summary>
+          <div class="blog-menu">
+            <button type="button" data-copy hidden>{% if chinese %}复制链接{% else %}Copy link{% endif %}</button>
+            <button type="button" data-native hidden>{% if chinese %}更多分享方式{% else %}Share via device{% endif %}</button>
+            <a href="https://twitter.com/intent/tweet?url={{ link }}&amp;text={{ name }}" target="_blank" rel="noopener noreferrer">X</a>
+            <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ link }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="mailto:?subject={{ name | replace: '+', '%20' }}&amp;body={{ link }}">{% if chinese %}电子邮件{% else %}Email{% endif %}</a>
+            <span class="blog-notice" role="status"></span>
+            <input aria-label="URL" type="text" readonly hidden value="{{ page.url | absolute_url }}">
+          </div>
+        </details>
+      </div>
+      <img class="blog-hero" width="1600" height="800" fetchpriority="high" src="{{ page.header.image | prepend: '/images/' | relative_url }}" alt="{{ page.cover_alt | escape }}">
+    </header>
+    <div class="blog-body">{{ content }}</div>
+    <footer class="blog-end">
+      <a href="{{ '/blog/' | relative_url }}">← Blog</a>
+      {% if chinese %}<a href="{{ page.english_url | relative_url }}" hreflang="en" lang="en">Read in English →</a>{% else %}<a href="{{ page.chinese_url | relative_url }}" hreflang="zh-Hans" lang="zh-Hans">阅读中文 →</a>{% endif %}
+    </footer>
+  </article>
+</main>

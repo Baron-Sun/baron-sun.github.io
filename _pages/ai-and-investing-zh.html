@@ -1,0 +1,105 @@
+---
+layout: blog-post
+title: "为什么我认为，通用 AI 永远无法替代人类炒股？"
+chinese_title: "为什么我认为，通用 AI 永远无法替代人类炒股？"
+lang: zh-Hans
+og_locale: zh_CN
+date: 2026-12-16 12:00:00 -0600
+permalink: /blog/ai-and-investing/zh/
+english_url: /blog/ai-and-investing/
+chinese_url: /blog/ai-and-investing/zh/
+description: "一亿个人问 AI 明天会不会下雨，天气不会变。如果他们问明天该买哪只股票呢？从大奖章基金到 Alpha Picks，聊聊当越来越多人交易同一个信号时，谁还能赚到超额收益。"
+excerpt: "一亿个人问 AI 明天会不会下雨，天气不会变。如果他们问明天该买哪只股票呢？"
+header:
+  image: ai-and-investing/markets.jpg
+cover_alt: "众多投资者坐在屏幕前，看着同一个 AI 和一条上涨的曲线。"
+---
+
+<p>最近经常看到有人用 ChatGPT、Claude、Gemini 来分析股票，让 AI 帮自己选股、调仓，甚至接入账户直接操作。</p>
+<p>我自己做 AI 和量化研究，也非常看好 AI 在金融领域的应用。但我始终认为，即使有一天通用 AI 的推理能力远远超过人类，普通投资者想靠它持续获得超额收益，依然很难。</p>
+<p>为什么？先从芝加哥的天气说起。</p>
+
+<h2 id="reflexivity">一、股市具有反身性（Reflexivity）</h2>
+<p>假设你问 AI，明天芝加哥会不会下雨？</p>
+<p>即使全世界有一亿个人得到了相同的答案，明天的天气也不会因此改变。</p>
+<p>但如果你问 AI，明天哪只股票会涨？</p>
+<p>当一亿个人得到相同的答案，并且同时采取行动的时候，结果就可能已经改变了。</p>
+<p>假设一只股票目前的价格是 100 美元，AI 通过分析认为它的合理估值是 120 美元。如果你能以 100 美元买入，股价回到合理估值时，你有 20% 的上涨空间。可如果几百万人同时看到这份分析并开始买入，轮到你成交时，股价可能已经涨到了 125 美元。</p>
+<p class="takeaway"><strong>AI 的估值完全正确，你依然可能亏钱。</strong></p>
+<p>更有意思的是，股价上涨本身还可能帮助企业以更低的成本融资、扩大生产、收购竞争对手，进而改变企业原本的基本面。</p>
+<p>这就是索罗斯所说的<a href="https://www.georgesoros.com/2008/11/06/the_crisis_what_to_do_about_it/">反身性</a>。市场参与者的认知影响价格，价格又可能改变现实中的基本面，进而影响人们的判断。</p>
+<p>说句题外话，我做研究时一直觉得，研究人类行为有个特别难的地方。一个人一旦意识到自己正在被观察，或者猜到了实验想研究什么，就可能改变自己的行为。我在股市里也常常想到这件事。一个关于市场的预测公开以后，听到预测的人会做出反应，而这些反应恰好会改变我们想预测的结果。</p>
+
+<h2 id="capacity">二、为什么真正有效的交易策略，往往不愿意公开？</h2>
+<p>这里不得不提我非常崇拜的一位投资大师 Jim Simons，以及他创立的文艺复兴科技（Renaissance Technologies）旗下的大奖章基金（Medallion Fund）。</p>
+<p>1993 年，大奖章基金停止接受新的外部资金。到 2005 年，基金基本完成了对外部投资者的资金清退。Simons 在<a href="https://www.govinfo.gov/content/pkg/CHRG-110hhrg56582/pdf/CHRG-110hhrg56582.pdf#page=135">美国国会听证会</a>上解释过，他们认为基金的规模已经过大，于是决定逐步退还外部资金。</p>
+<p>1988 年至 2018 年，大奖章基金的费前年平均收益率高达 66.07%。即使扣除高昂的管理费和业绩提成，年平均净收益率仍然达到 39.20%。</p>
+<figure>
+  <a href="/images/ai-and-investing/medallion.webp"><img src="/images/ai-and-investing/medallion.webp" width="1600" height="836" alt="大奖章基金 1988 至 2018 年的费前和费后年度收益率，平均值分别为 66.07% 和 39.20%。" loading="lazy"></a>
+  <figcaption>图中数字为 31 个年度收益率的算术平均值。数据取自 <a href="https://www.cornell-capital.com/uploads/papers/medallion-fund.pdf#page=4">Bradford Cornell 的论文表 1</a>。</figcaption>
+</figure>
+<p>为什么一个如此赚钱的基金，反而不愿意管理更多的钱？</p>
+<p>因为交易策略有一个非常重要的限制，叫作<strong>策略容量（Strategy Capacity）</strong>。假设你发现了一种非常有效的短线策略，试着想象三种情况。</p>
+<ul>
+  <li>用 10 万美元交易，可以轻松建仓和平仓。</li>
+  <li>用 1,000 万美元交易，实际成交价可能已经明显偏离你预期的价格。</li>
+  <li>用 10 亿美元交易，你自己的买卖就可能改变市场价格。</li>
+</ul>
+<p>当资金规模超过策略能够承载的上限，原本的超额收益就会逐渐被交易成本和市场冲击吞噬。</p>
+<p>在股市里，我们可以通过持有指数分享企业增长带来的收益。金融学用 Beta 衡量一项投资对市场波动的敏感程度。想在承担相应风险后再多赚一点，就是我们常说的寻找 Alpha。</p>
+<p>这里有一个简单的<a href="https://web.stanford.edu/~wfsharpe/art/active/active.htm">算术关系</a>。如果把整个市场作为基准，按投入的资金加权，扣费前，主动投资者作为一个整体只能拿到市场平均回报。有人跑赢，就有其他资金跑输。再扣掉交易和管理成本，整体就会落后。</p>
+<p>一家基金管理的钱太多，和几百万人各自拿钱复制同一个策略，看起来很不一样。可当他们在同一时间下单时，市场面对的是同一件事。</p>
+
+<h2 id="crowding">三、为什么我对越来越热门的主动选股服务持谨慎态度？</h2>
+<p>举一个很多投资者都熟悉的例子，Seeking Alpha 旗下的 <a href="https://help.seekingalpha.com/what-criteria-does-alpha-picks-use-to-select-its-top-performers">Alpha Picks</a>。它每个月通过量化模型筛选两只股票，综合考虑估值、成长性、盈利能力、每股收益预期修正和动量等因素。</p>
+<figure>
+  <a href="/images/ai-and-investing/alpha-picks.webp"><img src="/images/ai-and-investing/alpha-picks.webp" width="1600" height="744" loading="lazy" alt="截图所示的六个月内，Alpha Picks 回报为负 34.10%，标普 500 为负 8.78%。"></a>
+  <figcaption>根据我的 Seeking Alpha 截图整理。图中只展示了一个六个月区间。单凭这张图，无法判断跑输的原因，也无法推断策略长期是否有效。</figcaption>
+</figure>
+<p>我并不否认这套模型的价值。但大家有没有想过，假设最开始只有 1,000 名订阅者，后来变成了 10 万名，甚至 100 万名，会发生什么？</p>
+<p>每次公布股票，大量资金在同一时间买入同一只股票，尤其是流通盘较小的股票，谁还能拿到最初的价格？</p>
+<p>Alpha Picks 团队在<a href="https://seekingalpha.com/article/4829591-finding-opportunity-in-uncertain-markets-with-alpha-picks">官方直播</a>里也提到，部分流通盘较小的股票在推荐公布后会短暂上涨，这些跳涨往往在当天收盘前回落。</p>
+<p>随着参与的资金越来越多，我会担心三件事。</p>
+<ul>
+  <li>买入时，其他人的买单抬高了你的入场成本。</li>
+  <li>持仓时，越来越多的资金集中在相同的标的上。</li>
+  <li>卖出时，大家都在争夺有限的流动性。</li>
+</ul>
+<p>选股模型可能依然优秀，但后来参与者实际拿到的收益，未必能复制过去的表现。这就是<strong>拥挤交易（Crowded Trade）</strong>的问题。</p>
+
+<h2 id="publication">四、一个交易策略被公开之后，还能有多有效？</h2>
+<p>2016 年，金融学期刊 <em>The Journal of Finance</em> 发表了一篇我在专业课上仔细读过的论文。McLean 和 Pontiff 问了一个很有意思的问题，学术研究本身会不会让股票收益变得更难预测？</p>
+<figure class="paper">
+  <a href="/images/ai-and-investing/mclean-pontiff.webp"><img src="/images/ai-and-investing/mclean-pontiff.webp" width="1650" height="1255" alt="McLean 和 Pontiff 2016 年发表于《金融学期刊》的论文首页节选。" loading="lazy"></a>
+  <figcaption>R. David McLean 和 Jeffrey Pontiff（2016），<a href="https://doi.org/10.1111/jofi.12365" lang="en">Does Academic Research Destroy Stock Return Predictability?</a></figcaption>
+</figure>
+<p>两位作者分析了 97 个在以往学术研究中能预测股票收益差异的变量。与原研究样本期相比，相关投资组合的平均收益在样本外、论文发表前下降了 26%，在论文发表后下降了 58%。</p>
+<p>两者相差 32 个百分点。作者据此估计，研究成果公开后，投资者利用这些信息交易，解释了收益下降的一部分。</p>
+<p>换句话说，当越来越多人知道一个市场规律，并开始利用它赚钱时，这个规律本身就可能逐渐失效。</p>
+<p class="takeaway"><strong>一个策略越成功，就越容易吸引资金。而它吸引的资金越多，就越可能削弱自己的成功。</strong></p>
+
+<h2 id="ai">五、通用 AI 错就错在太聪明了</h2>
+<p>我目前研究的方向之一，就是 AI 会不会让人类的判断变得越来越相似（Homogenization）。这也是我对未来 AI 交易非常感兴趣的原因。</p>
+<p>当越来越多人使用相似的大语言模型，阅读相同的财报、新闻和宏观经济数据，依赖相似的分析逻辑时，我们的投资决策是否也会越来越趋同？</p>
+<p>Jiawei Wang 在 2026 年的一篇<a href="https://www.aof.org.hk/docs/default-source/default-document-library/non-technical-summary-wp-no-12-2026.pdf">工作论文</a>中分析了约 3,900 只美股的交易数据。研究发现，ChatGPT 推出后，那些披露文件较难读懂的公司，其股票交易更容易集中在同一方向，财报信息也更快地反映在价格里。</p>
+<figure class="paper">
+  <a href="/images/ai-and-investing/wang.webp"><img src="/images/ai-and-investing/wang.webp" width="1660" height="1676" alt="Jiawei Wang 关于大语言模型、价格发现与同步交易的工作论文摘要。" loading="lazy"></a>
+  <figcaption>Jiawei Wang（2026），<a href="https://www.aof.org.hk/docs/default-source/default-document-library/full-text-wp-no-12-2026.pdf#page=3" lang="en">Large Language Models, Price Discovery, and Synchronized Trading</a>。香港货币及金融研究中心工作论文第 12/2026 号。</figcaption>
+</figure>
+<p>这两个结果放在一起很有意思。AI 可以帮助大家更快读懂信息，而市场也可能因此更快消化这些信息。</p>
+<p>过去你需要花三个小时阅读一份财报，从里面发现一个被市场忽略的细节。现在 AI 可能只用十秒钟就帮你找到了。</p>
+<p>问题是，它也能在十秒钟内帮其他几百万人找到同一个细节。</p>
+<p><strong>当所有人都拥有同样的信息优势时，这种优势就不再是优势了。</strong></p>
+
+<h2 id="practice">六、那我自己会怎么使用 AI？</h2>
+<p>我几乎每天都会使用 AI，整理财报、分析宏观数据、研究期权异动、编写回测程序，以及寻找自己交易逻辑中的漏洞。</p>
+<p>我更愿意让 AI 回答这样的问题。</p>
+<ul>
+  <li>我的交易逻辑可能错在哪里？</li>
+  <li>市场目前已经消化了哪些预期？</li>
+  <li>这份财报应该怎么解读？有哪些隐患容易被忽略？</li>
+</ul>
+<p>我相信未来会有越来越多的专业 AI 交易系统，在特定领域远远超过人类交易员。但一家机构拥有独家数据、专有模型和执行优势，还能严格控制资金容量。每个人每月花 20 美元就能使用的通用 AI，很难独自提供这些优势。</p>
+<p><strong>AI 可以提高每个人的分析能力，却无法保证每个人都跑赢市场。</strong></p>
+<p>这也是为什么，即使未来 AI 变得再强大，我依然认为独立思考、形成自己的交易逻辑，是一项非常稀缺的能力。在这个万物皆可 AI 的时代里，这也是我们人类智慧独有的浪漫。</p>
+<p>希望大家喜欢我的文章，谢谢！</p>
